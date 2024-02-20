@@ -1,19 +1,36 @@
-1.	Math
-> 2.	Linear Algebra 
-> 3.	Matrix Multiplication
-> 4.	Calculus - Differential 
-> 5.	Fourier Transform, Fourier Series 
-6.	Algorithms 
-7.	Research Progress 
-8.	History and Concepts
-9.	Vocabulary 
-10.	Tech Stack 
-11.	Software: Machine Learning, Deep learning, Tensors, Transformers
-12.	Hardware: CPU, GPU, etc.? 
-13.	Popular Available tools 
-14.	Use cases of AI 
-15.	Products in market today 
-16.	Leading People in the field 
-17.	Leading Companies 
-18.	Hardware
-19.	Software
+* Math
+> * Linear Algebra 
+> * Matrix Multiplication
+> * Calculus - Differential 
+> * Fourier Transform, Fourier Series 
+* Algorithms 
+* Research Progress 
+* History and Concepts
+* Vocabulary 
+* Tech Stack 
+> * Software: Machine Learning, Deep learning, Tensors, Transformers
+> * Hardware: CPU, GPU, etc.? 
+* Popular Available tools 
+
+@dalle_openai
+
+[@midjourney](https://twitter.com/midjourney)
+* Use cases of AI 
+* Products in market today 
+* Leading People in the field 
+@ylecun
+
+[@AndrewYNg](https://twitter.com/AndrewYNg)
+[@karpathy](https://twitter.com/karpathy)
+* ****Leading Companies**** 
+> * **Hardware**
+[@NVIDIAAI](https://twitter.com/NVIDIAAI)
+
+> * **Software**
+
+> > [@BaiduResearch](https://twitter.com/BaiduResearch)
+> > [@GoogleAI](https://twitter.com/GoogleAI)
+> > @AIatMeta
+
+> * **Training **
+> [@DeepLearningAI](https://twitter.com/DeepLearningAI)
