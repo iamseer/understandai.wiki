@@ -1,4 +1,4 @@
-* Math
+``* Math
 > * Linear Algebra 
 > * Matrix Multiplication
 > * Calculus - Differential 
@@ -94,12 +94,18 @@ Demis Hassabis [@demishassabis](https://twitter.com/demishassabis)
 
 
 Neural network  (NN)
+
 ANN
+
 Recurrent NN 
+
 How does NN learn? 
 
+
 What is an attention layer? 
-What is a transformer? - a network architecture that looks ate everything everywhere all at once. No internal memory is needed. memory is replaced with self-reference within layer. 
+
+What is a transformer? - a network architecture that looks ate everything everywhere all at once. No internal memory is needed. memory is replaced 
+with self-reference within layer. 
 
 What is the context window? -- this is what is replacing the memory. 
 
